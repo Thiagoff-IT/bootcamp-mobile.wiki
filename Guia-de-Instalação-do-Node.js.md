@@ -1,156 +1,190 @@
-# Node
+# 🚀 Wiki de Instalação do Node.js
 
-O Node.js é uma plataforma baseada em JavaScript que permite o desenvolvimento de aplicações escaláveis e de alta performance. Este guia abrange os passos necessários para instalar o Node.js no Windows, macOS e Linux, além de dicas para configuração e resolução de problemas.
-
----
-
-## 1. Introdução
-
-O Node.js possibilita a execução de JavaScript no lado do servidor, facilitando o desenvolvimento de aplicações web, APIs e outros serviços. Ele vem acompanhado do npm (Node Package Manager), que é essencial para gerenciar dependências em projetos JavaScript.
+O Node.js é uma plataforma que permite executar JavaScript no lado do servidor, possibilitando a criação de aplicações escaláveis e de alta performance. Este guia foi elaborado para auxiliar na instalação do Node.js em diversos sistemas operacionais, com dicas e recursos úteis.
 
 ---
 
-## 2. Requisitos
+## 📋 1. Introdução
 
-- **Sistema Operacional:** Windows, macOS ou uma distribuição Linux.
-- **Permissões:** Acesso a privilégios administrativos (para instalação de softwares e configuração de variáveis de ambiente).
-- **Conexão com a Internet:** Necessária para download dos instaladores e pacotes.
+O Node.js torna possível o desenvolvimento de aplicações web, APIs e outros serviços utilizando JavaScript. Ele inclui o **npm** (Node Package Manager), essencial para gerenciar pacotes e dependências em seus projetos.
 
 ---
 
-## 3. Instalação no Windows
+## ⚙️ 2. Requisitos
 
-### 3.1. Utilizando o Instalador Oficial
-1. **Baixe o Instalador:**
-   - Acesse o site oficial do Node.js em [[nodejs.org](https://nodejs.org/)](https://nodejs.org/) e baixe o instalador (.msi) para Windows.
-2. **Execute o Instalador:**
-   - Clique duas vezes no arquivo baixado e siga as instruções do assistente de instalação. É recomendável manter as opções padrão, a menos que você precise de uma configuração específica.
-3. **Verificação:**
-   - Abra o Prompt de Comando e digite:
+- **Sistema Operacional:** Windows, macOS ou Linux.
+- **Permissões:** Acesso administrativo para instalação e configuração.
+- **Internet:** Necessária para baixar instaladores e pacotes.
+
+---
+
+## 🖥️ 3. Instalação no Windows
+
+### 🔹 3.1. Utilizando o Instalador Oficial
+
+1. **Baixar o Instalador:**
+   - Visite o site oficial: [[nodejs.org](https://nodejs.org/)](https://nodejs.org/) e baixe o instalador (.msi) para Windows.
+   - ![Download Icon](https://img.icons8.com/color/48/000000/download.png)
+
+2. **Executar o Instalador:**
+   - Dê um duplo clique no arquivo baixado e siga as instruções do assistente.
+   - Mantenha as opções padrão, a menos que tenha necessidades específicas.
+
+3. **Verificar a Instalação:**
+   - Abra o **Prompt de Comando** e execute:
      ```bash
      node -v
      ```
-     Esse comando exibirá a versão do Node.js instalada, confirmando que a instalação foi bem-sucedida.
+   - A versão do Node.js instalada será exibida, confirmando a instalação.
 
 ---
 
-## 4. Instalação no macOS
+## 🍎 4. Instalação no macOS
 
-### 4.1. Instalador Oficial (.pkg)
-1. **Baixe o Instalador:**
-   - No site oficial [[nodejs.org](https://nodejs.org/)](https://nodejs.org/), escolha a versão para macOS e baixe o arquivo .pkg.
-2. **Instale:**
+### 🔹 4.1. Utilizando o Instalador Oficial (.pkg)
+
+1. **Baixar o Instalador:**
+   - Acesse [[nodejs.org](https://nodejs.org/)](https://nodejs.org/) e faça o download do arquivo .pkg para macOS.
+   - ![Mac Icon](https://img.icons8.com/color/48/000000/mac-os.png)
+
+2. **Instalar:**
    - Execute o instalador e siga as instruções na tela.
-3. **Verificação:**
-   - Abra o Terminal e execute:
+
+3. **Verificar a Instalação:**
+   - Abra o **Terminal** e execute:
      ```bash
      node -v
      ```
-     Se o Node.js estiver corretamente instalado, você verá a versão instalada.
 
-### 4.2. Usando o Homebrew
-Se você utiliza o Homebrew, pode instalar o Node.js com um simples comando:
-1. **Abra o Terminal e execute:**
-   ```bash
-   brew install node
-   ```
-2. **Verifique a Instalação:**
-   ```bash
-   node -v
-   ```
+### 🔹 4.2. Usando o Homebrew
+
+1. **Instalar via Homebrew:**
+   - Se você possui o Homebrew, abra o Terminal e execute:
+     ```bash
+     brew install node
+     ```
+   - ![Homebrew Icon](https://img.icons8.com/color/48/000000/terminal.png)
+
+2. **Verificar a Instalação:**
+   - Execute:
+     ```bash
+     node -v
+     ```
 
 ---
 
-## 5. Instalação no Linux
+## 🐧 5. Instalação no Linux
 
-### 5.1. Utilizando o Repositório Oficial (Exemplo: Ubuntu/Debian)
-1. **Atualize o Sistema:**
+### 🔹 5.1. Usando o Repositório Oficial (Ex: Ubuntu/Debian)
+
+1. **Atualizar o Sistema:**
    ```bash
    sudo apt update && sudo apt upgrade
    ```
-2. **Instale o Curl (se necessário):**
+   - ![Update Icon](https://img.icons8.com/color/48/000000/update-left-rotation.png)
+
+2. **Instalar o Curl (se necessário):**
    ```bash
    sudo apt install curl
    ```
-3. **Configure o Repositório do Node.js:**
-   - Execute o script oficial para adicionar o repositório:
-     ```bash
-     curl -fsSL https://deb.nodesource.com/setup_current.x | sudo -E bash -
-     ```
-4. **Instale o Node.js:**
+
+3. **Adicionar o Repositório do Node.js:**
+   ```bash
+   curl -fsSL https://deb.nodesource.com/setup_current.x | sudo -E bash -
+   ```
+
+4. **Instalar o Node.js:**
    ```bash
    sudo apt install -y nodejs
    ```
-5. **Verifique a Instalação:**
+
+5. **Verificar a Instalação:**
    ```bash
    node -v
    ```
 
-### 5.2. Usando o NVM (Node Version Manager)
-O NVM é uma ferramenta que permite instalar e gerenciar múltiplas versões do Node.js:
-1. **Instale o NVM:**
+### 🔹 5.2. Usando o NVM (Node Version Manager)
+
+O **NVM** permite instalar e gerenciar múltiplas versões do Node.js.
+
+1. **Instalar o NVM:**
    ```bash
    curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.2/install.sh | bash
    ```
-   Após a instalação, feche e reabra o terminal ou execute:
-   ```bash
-   source ~/.bashrc
-   ```
-2. **Instale a Versão Desejada do Node.js:**
-   ```bash
-   nvm install node
-   ```
-   Ou para uma versão específica, substitua `node` por um número de versão, por exemplo, `nvm install 14`.
-3. **Verifique a Instalação:**
+   - Após a instalação, feche e reabra o terminal ou execute:
+     ```bash
+     source ~/.bashrc
+     ```
+   - ![NVM Icon](https://img.icons8.com/color/48/000000/code.png)
+
+2. **Instalar uma Versão do Node.js:**
+   - Para instalar a versão mais recente:
+     ```bash
+     nvm install node
+     ```
+   - Ou instale uma versão específica (por exemplo, a versão 14):
+     ```bash
+     nvm install 14
+     ```
+
+3. **Verificar a Instalação:**
    ```bash
    node -v
    ```
 
 ---
 
-## 6. Configuração Pós-Instalação
+## 🔧 6. Configuração Pós-Instalação
 
-### 6.1. Atualização do npm
-Após instalar o Node.js, é recomendado atualizar o npm para a versão mais recente:
+### 🔹 6.1. Atualizar o npm
+
+Atualize o npm para garantir que você esteja usando a versão mais recente:
 ```bash
 npm install -g npm
 ```
+- ![npm Icon](https://img.icons8.com/color/48/000000/npm.png)
 
-### 6.2. Criação de Projetos
-- **Inicialize um Projeto:**
-  - Utilize o comando:
-    ```bash
-    npm init
-    ```
-    Esse comando cria um arquivo `package.json` para gerenciar as dependências e configurações do projeto.
-- **Instale Dependências:**
-  - Exemplo, para instalar o framework Express:
-    ```bash
-    npm install express
-    ```
+### 🔹 6.2. Inicializar um Projeto
 
-### 6.3. Ferramentas Úteis
-- **nodemon:** Para reiniciar automaticamente a aplicação durante o desenvolvimento:
+1. **Criar um Projeto:**
+   - No diretório do seu projeto, execute:
+     ```bash
+     npm init
+     ```
+   - Isso criará um arquivo `package.json` para gerenciar as dependências.
+
+2. **Instalar Dependências:**
+   - Exemplo: para instalar o framework Express:
+     ```bash
+     npm install express
+     ```
+
+### 🔹 6.3. Ferramentas Úteis
+
+- **nodemon:** Ferramenta que reinicia automaticamente sua aplicação durante o desenvolvimento.
   ```bash
   npm install -g nodemon
   ```
+  - ![Nodemon Icon](https://img.icons8.com/color/48/000000/refresh.png)
 
 ---
 
-## 7. Resolução de Problemas Comuns
+## ❗ 7. Resolução de Problemas Comuns
 
 - **Variável PATH:**
-  - Se o comando `node -v` não funcionar, verifique se o diretório de instalação do Node.js está incluído na variável de ambiente PATH.
+  - Se o comando `node -v` não funcionar, verifique se o diretório de instalação está no PATH.
 - **Permissões:**
-  - Em sistemas Linux/macOS, se ocorrerem erros de permissão, tente utilizar `sudo` ou ajuste as permissões do diretório.
+  - Em Linux/macOS, use `sudo` ou ajuste as permissões, se necessário.
 - **Conflitos de Versão:**
-  - Caso tenha múltiplas versões do Node.js instaladas (especialmente ao usar o NVM), verifique qual versão está ativa com:
+  - Ao usar o NVM, confira a versão ativa com:
     ```bash
     nvm ls
     ```
 
 ---
 
-## 8. Conclusão
+## 🎯 8. Conclusão
 
-A instalação do Node.js é simples e adaptável a diferentes ambientes operacionais. Siga as instruções específicas para seu sistema e, em caso de dúvidas ou problemas, consulte a [[documentação oficial do Node.js](https://nodejs.org/en/docs/)](https://nodejs.org/en/docs/) para obter mais informações e suporte. Essa wiki foi criada para servir como um guia prático e rápido para que você possa iniciar seus projetos com Node.js sem complicações.
+A instalação do Node.js é simples e adaptável a diversos ambientes. Siga as instruções conforme o seu sistema operacional e, se precisar de ajuda adicional, consulte a [[documentação oficial do Node.js](https://nodejs.org/en/docs/)](https://nodejs.org/en/docs/) para obter mais informações e suporte.
+
+Este guia foi criado para facilitar o início de seus projetos com Node.js, reunindo dicas práticas e recursos visuais para uma melhor compreensão dos passos de instalação.
